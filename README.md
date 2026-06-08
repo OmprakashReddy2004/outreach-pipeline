@@ -2,7 +2,6 @@
 
 This project is a simple Python tool that helps automate outbound sales outreach.
 
-In plain English, it does this:
 
 1. You enter one company website or domain, like `stripe.com`.
 2. The app finds similar companies.
